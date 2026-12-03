@@ -1,0 +1,15 @@
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.csproj.AssemblyReference.cache
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day1.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Main.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.MainMenu.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Properties.Resources.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.csproj.GenerateResource.cache
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.csproj.CoreCompileInputs.cache
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day1Input.txt
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\AdventOfCode2026.exe.config
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\AdventOfCode2026.exe
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\AdventOfCode2026.pdb
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.exe
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.pdb
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day2Input.txt
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day2.resources
