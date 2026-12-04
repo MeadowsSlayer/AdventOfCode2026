@@ -58,6 +58,12 @@
     <Compile Include="Days\Day2.Designer.cs">
       <DependentUpon>Day2.cs</DependentUpon>
     </Compile>
+    <Compile Include="Days\Day3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Days\Day3.Designer.cs">
+      <DependentUpon>Day3.cs</DependentUpon>
+    </Compile>
     <Compile Include="Main.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -77,6 +83,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Days\Day2.resx">
       <DependentUpon>Day2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Days\Day3.resx">
+      <DependentUpon>Day3.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Main.resx">
       <DependentUpon>Main.cs</DependentUpon>
@@ -112,6 +121,9 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="Inputs\Day2Input.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Inputs\Day3Input.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
   </ItemGroup>

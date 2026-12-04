@@ -13,3 +13,5 @@ D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.exe
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.pdb
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day2Input.txt
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day2.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day3Input.txt
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day3.resources

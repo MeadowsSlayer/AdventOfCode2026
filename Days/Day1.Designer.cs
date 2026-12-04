@@ -30,7 +30,6 @@
         {
             this.input_list = new System.Windows.Forms.RichTextBox();
             this.input_title = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.common_numbers_box = new System.Windows.Forms.RichTextBox();
@@ -60,22 +59,11 @@
             this.input_title.AutoSize = true;
             this.input_title.Font = new System.Drawing.Font("PT Serif", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.input_title.ForeColor = System.Drawing.Color.Lime;
-            this.input_title.Location = new System.Drawing.Point(12, 9);
+            this.input_title.Location = new System.Drawing.Point(218, 9);
             this.input_title.Name = "input_title";
-            this.input_title.Size = new System.Drawing.Size(242, 43);
+            this.input_title.Size = new System.Drawing.Size(307, 43);
             this.input_title.TabIndex = 4;
-            this.input_title.Text = "Input Numbers";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("PT Serif", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.ForeColor = System.Drawing.Color.Lime;
-            this.label1.Location = new System.Drawing.Point(437, 9);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(124, 43);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "Output";
+            this.input_title.Text = "Day 1: Sorting Gifts";
             // 
             // label2
             // 
@@ -195,7 +183,6 @@
             this.Controls.Add(this.common_numbers_box);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Controls.Add(this.input_title);
             this.Controls.Add(this.input_list);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
@@ -211,7 +198,6 @@
 
         private System.Windows.Forms.RichTextBox input_list;
         private System.Windows.Forms.Label input_title;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.RichTextBox common_numbers_box;

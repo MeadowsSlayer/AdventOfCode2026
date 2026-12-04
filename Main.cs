@@ -20,7 +20,7 @@ namespace AdventOfCode2026
 
         private void Main_Load(object sender, EventArgs e)
         {
-            loadform(new Day2());
+            loadform(new Day3());
         }
 
         public void loadform(Object Form)
