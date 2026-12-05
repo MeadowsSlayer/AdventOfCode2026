@@ -20,7 +20,7 @@ namespace AdventOfCode2026
 
         private void Main_Load(object sender, EventArgs e)
         {
-            loadform(new Day3());
+            loadform(new MainMenu());
         }
 
         public void loadform(Object Form)
@@ -35,6 +35,11 @@ namespace AdventOfCode2026
             this.main_panel.Controls.Add(f);
             this.main_panel.Tag = f;
             f.Show();
+        }
+
+        private void button_back_Click(object sender, EventArgs e)
+        {
+            loadform(new MainMenu());
         }
     }
 }

@@ -31,7 +31,7 @@
             this.title_label = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
             this.main_panel = new System.Windows.Forms.Panel();
-            this.button1 = new System.Windows.Forms.Button();
+            this.button_back = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // title_label
@@ -63,17 +63,18 @@
             this.main_panel.Size = new System.Drawing.Size(744, 480);
             this.main_panel.TabIndex = 4;
             // 
-            // button1
+            // button_back
             // 
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Font = new System.Drawing.Font("PT Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.button1.ForeColor = System.Drawing.Color.Lime;
-            this.button1.Location = new System.Drawing.Point(588, 602);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(184, 45);
-            this.button1.TabIndex = 5;
-            this.button1.Text = "Back";
-            this.button1.UseVisualStyleBackColor = false;
+            this.button_back.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button_back.Font = new System.Drawing.Font("PT Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button_back.ForeColor = System.Drawing.Color.Lime;
+            this.button_back.Location = new System.Drawing.Point(588, 602);
+            this.button_back.Name = "button_back";
+            this.button_back.Size = new System.Drawing.Size(184, 45);
+            this.button_back.TabIndex = 5;
+            this.button_back.Text = "Back";
+            this.button_back.UseVisualStyleBackColor = false;
+            this.button_back.Click += new System.EventHandler(this.button_back_Click);
             // 
             // Main
             // 
@@ -81,7 +82,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(15)))), ((int)(((byte)(35)))));
             this.ClientSize = new System.Drawing.Size(800, 659);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.button_back);
             this.Controls.Add(this.main_panel);
             this.Controls.Add(this.label13);
             this.Controls.Add(this.title_label);
@@ -99,7 +100,7 @@
         private System.Windows.Forms.Label title_label;
         private System.Windows.Forms.Label label13;
         private System.Windows.Forms.Panel main_panel;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button button_back;
     }
 }
 

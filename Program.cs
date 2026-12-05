@@ -18,7 +18,8 @@ namespace AdventOfCode2026
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Main());
+            main_form = new Main();
+            Application.Run(main_form);
         }
     }
 }

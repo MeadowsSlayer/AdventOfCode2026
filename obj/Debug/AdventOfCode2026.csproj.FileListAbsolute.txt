@@ -15,3 +15,12 @@ D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day2Input.txt
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day2.resources
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Inputs\Day3Input.txt
 D:\PetProjects\AdventOfCode2026\AdventOfCode2026\obj\Debug\AdventOfCode2026.Days.Day3.resources
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day1.resx
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day2.resx
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day3.resx
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day1.cs
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day1.Designer.cs
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day2.cs
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day2.Designer.cs
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day3.cs
+D:\PetProjects\AdventOfCode2026\AdventOfCode2026\bin\Debug\Days\Day3.Designer.cs
